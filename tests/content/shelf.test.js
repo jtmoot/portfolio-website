@@ -9,7 +9,7 @@ describe("shelf content", () => {
   it("has Joshua's four lists in order", () => {
     expect(SHELF.map((s) => s.id)).toEqual(["now", "text", "next", "read"]);
     const count = Object.fromEntries(SHELF.map((s) => [s.id, s.books.length]));
-    expect(count).toEqual({ now: 3, text: 3, next: 9, read: 18 });
+    expect(count).toEqual({ now: 3, text: 3, next: 8, read: 19 });
   });
 
   it("gives every book a title, an author and a cover that exists (or none, for a drawn one)", () => {

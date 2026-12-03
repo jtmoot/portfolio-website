@@ -10,7 +10,7 @@ export const SHELF = [
     id: "now",
     title: "Currently reading",
     books: [
-      book("same-as-ever", "Same as Ever", "Morgan Housel", ["Psychology", "Risk", "Investing"]),
+      book("how-the-world-works", "How the World Really Works", "Vaclav Smil", ["Energy", "Materials", "Food"]),
       book("socrates-express", "The Socrates Express", "Eric Weiner", ["Philosophy", "History of ideas"]),
       book("how-not-to-be-wrong", "How Not to Be Wrong: The Power of Mathematical Thinking", "Jordan Ellenberg", ["Mathematics", "Statistics", "Reasoning"]),
     ],
@@ -29,7 +29,6 @@ export const SHELF = [
     title: "Up next",
     books: [
       book("zen-flesh", "Zen Flesh, Zen Bones", "Paul Reps & Nyogen Senzaki"),
-      book("how-the-world-works", "How the World Really Works", "Vaclav Smil"),
       book("existentialist-cafe", "At the Existentialist Café", "Sarah Bakewell"),
       book("how-to-live", "How to Live: A Life of Montaigne", "Sarah Bakewell"),
       book("laws-of-human-nature", "The Laws of Human Nature", "Robert Greene"),
@@ -43,6 +42,7 @@ export const SHELF = [
     id: "read",
     title: "Already read",
     books: [
+      book("same-as-ever", "Same as Ever", "Morgan Housel"),
       book("meditations", "Meditations", "Marcus Aurelius"),
       book("changing-world-order", "Principles for Dealing with the Changing World Order", "Ray Dalio"),
       book("deep-work", "Deep Work", "Cal Newport"),
